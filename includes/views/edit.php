@@ -60,7 +60,7 @@ foreach ( $all_content as $item ) { $page_url_map[ $item['id'] ] = $item['url'];
 					<div class="ccm-card__body">
 						<div class="ccm-field-group">
 							<label class="ccm-label" for="ccm-title">Snippet Title <span class="ccm-required">*</span></label>
-							<input type="text" id="ccm-title" name="title" class="ccm-input" value="<?php echo esc_attr( $title ); ?>" placeholder="Hero Banner" required>
+							<input type="text" id="ccm-title" name="title" class="ccm-input" value="<?php echo esc_attr( $title ); ?>" placeholder="e.g. Hero banner" required>
 						</div>
 						<div class="ccm-field-group">
 							<label class="ccm-label" for="ccm-notes">Notes <span class="ccm-label__hint">Optional reminder for yourself</span></label>
@@ -154,8 +154,8 @@ foreach ( $all_content as $item ) { $page_url_map[ $item['id'] ] = $item['url'];
 						<div id="ccm-page-selector" class="ccm-page-selector <?php echo 'all' === $scope ? 'ccm-hidden' : ''; ?>">
 							<label class="ccm-label">Select Pages / Posts</label>
 							<div class="ccm-search-box">
+								<input type="text" id="ccm-page-search" class="ccm-input ccm-input--search-right" placeholder="Filter pages…">
 								<span class="dashicons dashicons-search"></span>
-								<input type="text" id="ccm-page-search" class="ccm-input ccm-input--search" placeholder="Filter pages…">
 							</div>
 							<ul class="ccm-page-list" id="ccm-page-list">
 								<?php foreach ( $all_content as $item ) : ?>
