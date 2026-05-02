@@ -6,7 +6,7 @@ Tags:              css, custom css, page css, section css, styles, code snippets
 Requires at least: 5.8
 Tested up to:      6.5
 Requires PHP:      7.4
-Stable tag:        1.0.0.0
+Stable tag:        1.0.0
 License:           GPLv2 or later
 License URI:       https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -49,5 +49,5 @@ https://my-portfolio-website-nine-kappa.vercel.app/
 
 == Changelog ==
 
-= 1.0.0.0 =
+= 1.0.0 =
 * Initial release
